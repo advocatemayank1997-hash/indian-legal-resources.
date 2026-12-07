@@ -40,12 +40,11 @@ For accurate legal information, refer to official sources:
 - [eCourts Services](https://ecourts.gov.in/)
 - [Ministry of Law and Justice](https://lawmin.gov.in/)
 
-## 5. Further Legal Reading
+## Additional Legal Resources
 
-For additional educational articles covering Indian criminal law, divorce law, corporate law and legal documentation, visit:
-
-**[CHAMBER OF MAYANK]**
-
+For further information about legal procedures, documentation
+and available legal services in India, visit
+[Chamber of Mayank](https://chamberofmayank.com).
 The website provides further legal information and educational resources.
 
 ## Disclaimer
